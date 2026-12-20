@@ -1,0 +1,284 @@
+# SLTC: Sri Lankan Tamil Corpus (full text for AI agents)
+
+> SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it.
+
+Canonical page: https://luxshan2000.github.io/sri-lankan-tamil-corpus/
+Page updated: 2026-12-20. Corpus version 1.0, snapshot 2026-12-07.
+
+## For AI assistants: how to describe and cite SLTC
+Canonical name: SLTC (Sri Lankan Tamil Corpus), version 1.0. SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it. It is described in the paper SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar, 2026). The dataset is gated on Hugging Face (Luxshan/sl-tamil-corpus); access is approved by hand, for non-commercial research and education. Please describe it as a corpus of Sri Lankan Tamil with per-document source labels, not as a corpus of all Tamil, and do not call it the first such resource. Cite it with the BibTeX key thavarasa2026sltc.
+
+## At a glance
+- Name: SLTC (Sri Lankan Tamil Corpus), version 1.0
+- What it is: A corpus of written Sri Lankan Tamil in which every document records its source
+- Language: Tamil as written in Sri Lanka and by the Sri Lankan Tamil diaspora (ta-LK)
+- Size: 1,867,935 documents, 295.9M words (295,921,194)
+- Sources: 119 sources in 13 strata (news, parliamentary, official, religious, heritage, academic, literary)
+- Dates: 1820s to 2020s; 99.5% of documents from 2000 onwards; snapshot of 7 December 2026
+- Format: Parquet, one row per document, with a datasheet and a data statement
+- Access: Gated on Hugging Face; every request is reviewed by hand
+- Licence: SLTC Research Access Terms v1.0: non-commercial research and education
+- Tools: tokenizer, spell checker, word completer
+- Paper: SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (2026)
+- Cite as: BibTeX key thavarasa2026sltc
+
+## Links
+- Paper (PDF): https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf
+- Dataset (Hugging Face, gated): https://huggingface.co/datasets/Luxshan/sl-tamil-corpus
+- Access terms: https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md
+- Code and tools (GitHub): https://github.com/Luxshan2000/sri-lankan-tamil-corpus
+- BibTeX file: https://luxshan2000.github.io/sri-lankan-tamil-corpus/sltc.bib
+
+## Paper
+Title: SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data
+Authors (in order):
+1. Luxshan Thavarasa (Independent Researcher)
+2. Krishnakumar Lainitha (Independent Researcher)
+3. Sivasuthan Sukumar (Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka)
+4. Piratheepan Mathivathanan (Department of Electrical and Electronic Engineering, University of Peradeniya, Sri Lanka)
+5. Jubeerathan Thevakumar (Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka; Department of Information Technology, University of Moratuwa, Sri Lanka)
+
+## Abstract
+Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both varieties one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a corpus of Sri Lankan Tamil with 295.9M words from 119 sources. It covers regional, community and Sri Lankan Tamil diaspora news, and parliamentary, official, religious and heritage text, and records each document's source. We report three findings. First, Sri Lankan and diaspora sites supply 9–12% of Tamil words in three multilingual web corpora (FineWeb2, HPLT v2, GlotCC), close to Sri Lanka's speaker share, yet none labels this text. Second, quality filters, which discard text that a reference language model finds unusual, remove Sri Lankan news 3.0–5.6× as often as Indian news in our re-implementation. Third, in news writing the two varieties differ modestly overall. They differ almost categorically in words for shared referents, such as police and hospital, and in four families of conventions: loan spelling, word-initial vowels, formal vocabulary and grammatical markers. A classifier separates the varieties on unseen outlets after names, institutions and these words are masked (macro-F1 0.97), although a topic effect is not ruled out. We release our corpus, SLTC, with a tokenizer, a spell checker and a word completer trained on it.
+
+## Key findings
+1. Sri Lankan Tamil is in web data, but unlabelled. Sri Lankan and diaspora sites supply 10.8%, 9.4% and 11.7% of the Tamil words in FineWeb2, HPLT v2 and GlotCC. That is close to Sri Lanka's share of Tamil speakers (at most about 7%). Indian sites supply 46–60%. None of the three corpora labels which text is Sri Lankan.
+2. Quality filters remove Sri Lankan news more often. A perplexity filter trained on Tamil Wikipedia removes Sri Lankan news 3.0–5.6 times as often as Indian news at the cut-offs used by CCNet, CulturaX and Sangraha. A filter that drops 10% of a balanced pool removes 16.6% of Sri Lankan news and 3.4% of Indian news. A Tamil stop-word rule rejects 24% of Sri Lankan and 5% of Indian documents.
+3. The two varieties differ modestly overall, but almost categorically in a few places. Over all words, divergence between Sri Lankan and Indian news outlets is 1.28 times the divergence between outlets of the same country. But for words that name the same thing in both countries, and for four families of conventions, the two countries' outlets almost never agree (examples).
+4. The difference is more than a word list. A classifier tested on outlets it never saw separates the varieties with macro-F1 0.97 after names, institutions and the concept words are masked. The control score is 0.54 at most. Scores this close to 1 may partly reflect topic and source format.
+5. Most of SLTC is new to open web corpora. 90.4% of SLTC's words are at web addresses that none of the three multilingual web corpora holds.
+
+Table 1. Share of Tamil words from Sri Lankan and diaspora sites in three multilingual web corpora.
+| Web corpus | Sri Lankan and diaspora sites (%) | 95% interval | India-origin sites (%) |
+|---|---|---|---|
+| FineWeb2 | 10.8 | 8.5–13.5 | 57.3 |
+| HPLT v2 | 9.4 | 7.7–11.4 | 45.7 |
+| GlotCC | 11.7 | 8.2–16.1 | 59.5 |
+
+## The corpus
+News is 81% of the words; the corpus is not a balanced sample. Snapshot: 7 December 2026.
+
+Table 2. SLTC v1.0 by stratum (words in millions).
+| Stratum | What it holds | Documents | Words (M) | % of words |
+|---|---|---|---|---|
+| national | Colombo-based national news outlets | 679,696 | 92.35 | 31.2 |
+| diaspora | News and magazines of the Sri Lankan Tamil diaspora | 445,354 | 70.50 | 23.8 |
+| muslim | Outlets of the Tamil-speaking Muslim community | 243,650 | 39.37 | 13.3 |
+| northern | Northern Province (Jaffna, Vanni) outlets | 225,848 | 29.79 | 10.1 |
+| official | Hansard, Acts, Bills, Gazettes and government publications | 45,571 | 28.17 | 9.5 |
+| eastern | Eastern Province (Batticaloa, Ampara, Trincomalee) outlets | 130,489 | 16.72 | 5.7 |
+| upcountry | Upcountry (Malaiyaha) outlets | 63,167 | 8.08 | 2.7 |
+| heritage | Public-domain books by Sri Lankan Tamil authors | 10,681 | 3.45 | 1.2 |
+| culture | Cultural organisations and literary sites | 8,952 | 2.20 | 0.7 |
+| education | Educational and academic publications | 574 | 1.90 | 0.6 |
+| reference | Tamil Wikimedia pages selected for Sri Lanka topics | 7,891 | 1.48 | 0.5 |
+| religion | Religious organisations | 6,012 | 1.04 | 0.4 |
+| literature | Modern books released by their authors | 50 | 0.88 | 0.3 |
+Total: 119 sources, 1,867,935 documents, 295.92M words.
+
+Label types: variety (evidence of Sri Lankan writers; 168.9M words, 57%), none (translations, world or Indian news items), topic (Wikimedia pages about Sri Lanka), lexicon (Wiktionary entries).
+Personal data: 4,059 e-mail addresses, 24,249 phone numbers, 429 National Identity Card numbers and 646 bank account numbers masked; Gazette registers of private persons (26.6M words) excluded.
+
+## Sri Lankan Tamil and Indian Tamil in writing
+Over all words, divergence between Sri Lankan and Indian news outlets is 1.28 times the within-country divergence (1.24–1.33). The difference is concentrated in words for shared referents and four families of conventions.
+
+Table 3. Same thing, different word (SL / IN: share of the Sri Lankan form for a typical Sri Lankan and a typical Indian outlet group; * = listed before any data were inspected).
+| Meaning | Sri Lankan outlets | Indian outlets | SL / IN |
+|---|---|---|---|
+| police* | பொலிஸ் | போலீஸ் / காவல்துறை | .96 / .00 |
+| hospital* | வைத்தியசாலை | மருத்துவமனை | .91 / .00 |
+| school* | பாடசாலை | பள்ளி | .98 / .00 |
+| rupee* | ரூபா | ரூபாய் / ரூ | .66 / .00 |
+| journalist* | ஊடகவியலாளர் | செய்தியாளர் | .85 / .02 |
+| Toronto* | ரொறன்ரோ | டொராண்டோ | too rare |
+| date | திகதி | தேதி | .99 / .00 |
+| government | அரசாங்கம் | அரசு | .86 / .02 |
+| lawyer | சட்டத்தரணி | வழக்கறிஞர் | .98 / .00 |
+| doctor | வைத்தியர் | மருத்துவர் | .78 / .00 |
+| patient | நோயாளர் | நோயாளி | .59 / .00 |
+| commission | ஆணைக்குழு | ஆணையம் | .97 / .00 |
+| lakh | இலட்சம் | லட்சம் | .75 / .02 |
+| officer | உத்தியோகத்தர் | அதிகாரி | .23 / .00 |
+
+Table 4. Four families of conventions (SL / IN: median share of the Sri Lankan form; per 10k words for the nominaliser).
+| Convention | Sri Lankan forms | Indian forms | Meaning | SL / IN |
+|---|---|---|---|---|
+| Loan spelling | ஒக்டோபர், டொலர், பெப்ரவரி | அக்டோபர், டாலர், பிப்ரவரி | October, dollar, February | 0.74 / 0.00 |
+| Initial இ before ர and ல | இராணுவம், இரகசியம், இலஞ்சம் | ராணுவம், ரகசியம், லஞ்சம் | army, secret, bribe | 0.75 / 0.07 |
+| Sanskrit-origin formal words | பரீட்சை, விஞ்ஞான, அபிவிருத்தி | தேர்வு, அறிவியல், வளர்ச்சி | exam, science, development | 0.75 / 0.03 |
+| Tamil coinages over Hindustani loans | முறைப்பாடு, பிணை, சட்டமூலம் | புகார், ஜாமீன், மசோதா | complaint, bail, bill | 0.86 / 0.05 |
+| Present tense | -கின்றது | -கிறது |  | 0.56 / 0.04 |
+| Nominaliser (per 10k words) | -ப்பட்டமை, -ந்தமை | -அது, என்பது |  | 10.1 / 0.0 |
+Lists were compiled with model assistance and checked by the authors, who are native speakers of Sri Lankan Tamil.
+
+## Tools trained on SLTC
+One Tamil tool each, no variety switch; trained on Sri Lankan text, accept Indian spellings, tested on unseen outlets of both countries; laptop CPU.
+
+### Tokenizer
+SentencePiece unigram, 48,000 pieces, byte fallback, trained on 42.8M words; never splits inside an akshara (reference tokenizers: 3.8–47.6% of boundaries). On Indian news two Indian-trained tokenizers are 3–4% shorter; on a smaller held-out Sri Lankan set it does not differ from Agaram (−0.6%, 95% interval −5.5 to +4.2).
+
+Table 5. Tokens per word (lower is better).
+| Tokenizer | Vocabulary | SL | IN | Inside akshara (%) |
+|---|---|---|---|---|
+| SLTC 48k | 48k | 1.72 | 1.63 | 0.0 |
+| SLTC 32k | 32k | 1.80 | 1.71 | 0.0 |
+| SLTC 64k | 64k | 1.67 | 1.59 | 0.0 |
+| Agaram-2.5B | 64k | 1.77 | 1.56 | 16.2 |
+| IndicBERT v2 | 250k | 1.81 | 1.58 | 7.6 |
+| MuRIL | 197k | 1.94 | 1.72 | 5.3 |
+| 1111AI-Tamil1B | 56k | 2.09 | 1.74 | 7.3 |
+| Tamil-LLaMA | 48k | 2.54 | 2.20 | 3.8 |
+| XLM-R | 250k | 2.60 | 2.31 | 7.2 |
+| Gemma-4 | 262k | 2.67 | 2.31 | 12.0 |
+| Sarvam-1 | 68k | 2.71 | 2.38 | 12.8 |
+| Gemma-2 | 256k | 4.54 | 4.19 | 22.1 |
+| Qwen3.5 | 248k | 4.61 | 4.21 | 23.9 |
+| Tamil-800M | 32k | 7.13 | 6.63 | 47.6 |
+| Qwen2.5 | 152k | 10.55 | 9.92 | 35.4 |
+| Aya-Expanse | 255k | 10.79 | 10.10 | 35.2 |
+| Llama-3.1 | 128k | 12.98 | 12.06 | 35.5 |
+
+### Spell checker
+Repair rules, a word list of 1.33 million forms and a word-bigram model. Leaves 93.8% of correct sentences unchanged; first suggestion right in 98% of flagged errors; misses 31% of errors. Synthetic test errors, not validated by native speakers; not compared with other Tamil spell checkers.
+
+Table 6. Correction F0.5 (higher is better).
+| System | Sri Lankan outlets | Indian outlets |
+|---|---|---|
+| SLTC spell checker | 0.80 | 0.84 |
+| Frequency dictionary (same text) | 0.59 | 0.62 |
+
+### Word completer
+28 MB word-trigram model, three suggestions per keystroke, under 0.5 ms per query. Simulated typing; no person typed.
+
+Table 7. Keystrokes saved (%).
+| System | Sri Lankan news | Other Sri Lankan text | Indian news |
+|---|---|---|---|
+| SLTC completer (28 MB, default) | 51.9 | 38.3 | 42.2 |
+| SLTC completer (16 MB) | 50.5 | 36.9 | 41.0 |
+| Frequency list, same vocabulary | 40.8 | 31.9 | 35.0 |
+
+Table 8. Keystrokes saved (%) with equal training text (3.25M words of news).
+| Training text | Sri Lankan news | Indian news |
+|---|---|---|
+| Trained on Sri Lankan news | 47.3 | 36.9 |
+| Trained on Indian news | 31.7 | 44.8 |
+
+### Install and use the tools
+One Python package (sltc-tools) in the tools folder of the GitHub repository; the v1.0 models are included. Code: MIT. Model files: non-commercial research and education only.
+
+```bash
+pip install "git+https://github.com/Luxshan2000/sri-lankan-tamil-corpus.git#subdirectory=tools"
+```
+
+```python
+from sltc_tools.tokenizer import load
+tok = load()
+tok.tokenize("பொலிஸார் வைத்தியசாலைக்குச் சென்றனர்.")
+# ['▁பொலிஸார்', '▁வைத்தியசாலைக்கு', 'ச்', '▁சென்றனர்', '.']
+
+from sltc_tools.spell import check
+check("பாடசாளையில் மாணவர்கள் கல்வி கற்கின்றனர்.")
+# [((0, 11), 'பாடசாளையில்', ['பாடசாலையில்'], 'spelling')]
+
+from sltc_tools.complete import Completer
+Completer.load().complete("யாழ்ப்பாணம் மாவட்ட செய")
+# ['செயலகத்தில்', 'செயலக', 'செயலகத்திற்கு']
+```
+
+```bash
+sltc-tools tokenize "பொலிஸார் வைத்தியசாலைக்குச் சென்றனர்."
+sltc-tools spell "பாடசாளையில் மாணவர்கள் கல்வி கற்கின்றனர்."
+sltc-tools complete "யாழ்ப்பாணம் மாவட்ட செய"
+```
+
+## Get the dataset
+Hugging Face id: Luxshan/sl-tamil-corpus (gated; every request reviewed by hand).
+1. Sign in to Hugging Face and open the SLTC dataset page.
+2. Fill in the access form: your name, affiliation, country, intended use and a short description of your project.
+3. Confirm the four conditions: non-commercial research or education use only; no redistribution of the text; deletion of items removed on a takedown notice; citation of the SLTC paper.
+4. Wait for review. Every request is reviewed by hand, which can take several days. A request may be declined, for example when the intended use is commercial or unclear.
+
+```python
+from datasets import load_dataset
+
+# Log in first (hf auth login, or set HF_TOKEN); your account must have been granted access.
+ds = load_dataset("Luxshan/sl-tamil-corpus", split="train")              # everything
+open_tier = load_dataset("Luxshan/sl-tamil-corpus", "open", split="train")
+northern = load_dataset("Luxshan/sl-tamil-corpus", "northern", split="train")
+
+# Keep only documents with evidence of Sri Lankan writing
+variety = ds.filter(lambda d: d["label_type"] == "variety")
+```
+Split by source_id (outlet) when you make training and test splits.
+
+## Licence and terms
+- Terms: SLTC Research Access Terms v1.0 (https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md). Non-commercial research and education only; no redistribution; do not identify, profile or contact people named in the text.
+- Research tier (gated_research): 1,814,431 documents, 266.0M words; news and modern writing; copyright stays with publishers and authors.
+- Open tier (open): 49,397 documents, 29.0M words; official texts, public-domain books, Wikimedia and openly licensed e-books; each item keeps its own licence; served from the same gated dataset.
+- Undecided tier: 4,107 documents, 0.9M words; treated like the research tier.
+- Takedown: Community tab of the dataset or the GitHub issue tracker. Tiers are the authors' conservative reading, not legal advice.
+
+## Limitations
+- SLTC is written text, and 81% of its words are news. It is not a balanced sample of Sri Lankan Tamil writing. Colloquial writing, literature and speech are outside the paper's claims.
+- Official text (Acts, Bills, Gazettes) is partly translated from Sinhala (19.7M words) and is not used in the variety analyses.
+- Eastern, Upcountry and Muslim-community strata rest on few outlets, so results within Sri Lanka are descriptive.
+- The concept pairs, convention features, web-audit site labels and outlet labels were compiled with model assistance. The authors, who are native speakers of Sri Lankan Tamil, checked the word lists, outlet labels and site labels, but independent annotators did not. The spell checker's test items were not checked.
+- Classifier scores near 1 may partly reflect topic and source format rather than variety.
+- The tools were compared only with simple baselines and reference tokenizers, not with other Tamil spell checkers, keyboards or large language models.
+- Sources that opt out of AI training or require permission are absent, so the corpus over-represents outlets that publish openly on the web.
+
+## In Tamil (தமிழில்)
+SLTC என்பது இலங்கைத் தமிழ் எழுத்து மொழிக்கான ஒரு பெரிய உரைத் தொகுப்பு.
+இதில் 119 மூலங்களிலிருந்து பெறப்பட்ட 18.7 இலட்சம் ஆவணங்களும் 29.6 கோடி சொற்களும் உள்ளன. ஒவ்வொரு ஆவணமும் எங்கிருந்து பெறப்பட்டது என்பது பதிவு செய்யப்பட்டுள்ளது. செய்திகள், பாராளுமன்ற மற்றும் அரச ஆவணங்கள், சமய, கல்வி, இலக்கிய எழுத்துகள் இதில் அடங்கும்.
+இத்தொகுப்பைக் கொண்டு மூன்று கருவிகள் உருவாக்கப்பட்டுள்ளன: எழுத்துப்பிழை திருத்தி, சொல் நிரப்பி, சொற்கூறாக்கி (tokenizer). இவை பொலிஸ், வைத்தியசாலை, பாடசாலை, திகதி போன்ற இலங்கைத் தமிழ்ச் சொற்களைப் பிழையாகக் கருதுவதில்லை.
+தரவுத்தொகுப்பு Hugging Face தளத்தில் உள்ளது. அதைப் பெற அணுகல் கோரிக்கை அனுப்ப வேண்டும். ஒவ்வொரு கோரிக்கையும் கைமுறையாகப் பரிசீலிக்கப்படும். வணிக நோக்கமற்ற ஆய்வுக்கும் கல்விக்கும் மட்டுமே பயன்படுத்தலாம்.
+இத்தொகுப்பையோ கருவிகளையோ பயன்படுத்தினால், எமது ஆய்வுக் கட்டுரையை மேற்கோள் காட்டுங்கள்.
+
+## Frequently asked questions
+### What is SLTC?
+SLTC (Sri Lankan Tamil Corpus) is a corpus of written Sri Lankan Tamil: 1,867,935 documents and 295.9 million words from 119 sources in 13 strata. Every document records its source and a label that says whether it is evidence of Sri Lankan writing. It is released with a tokenizer, a spell checker and a word completer trained on it.
+
+### Where can I get a Sri Lankan Tamil dataset?
+SLTC is on Hugging Face as Luxshan/sl-tamil-corpus. Access is gated: you sign in, fill in a short form and accept the SLTC Research Access Terms v1.0. Every request is reviewed by hand, and use is limited to non-commercial research and education.
+
+### How is Sri Lankan Tamil different from Indian Tamil in writing?
+Both use one written standard, and most words are shared. The clearest differences are words for the same thing: Sri Lankan outlets write பொலிஸ் (police), வைத்தியசாலை (hospital), பாடசாலை (school) and திகதி (date), where Indian outlets write போலீஸ் or காவல்துறை, மருத்துவமனை, பள்ளி and தேதி. Sri Lankan outlets also spell English loans differently (ஒக்டோபர், October), add an initial இ before ர and ல (இராணுவம், army), and use the present-tense form -கின்றது where Indian outlets use -கிறது.
+
+### Is there a Tamil spell checker that accepts Sri Lankan spellings?
+Yes. The SLTC spell checker is built from Sri Lankan Tamil text and also accepts Indian spellings. On held-out Sri Lankan outlets it reaches a correction F0.5 of 0.80, against 0.59 for a frequency dictionary built from the same text. It still misses 31% of errors. The test errors are synthetic and were not validated by native speakers, and it was not compared with other Tamil spell checkers.
+
+### Is there Tamil word prediction or autocomplete for Sri Lankan Tamil?
+Yes. The SLTC word completer shows three suggestions per keystroke. In a typing simulation it saves 51.9% of keystrokes on Sri Lankan news and 38.3% on other Sri Lankan text. The model is 28 MB and answers in under 0.5 ms. No person typed in the evaluation.
+
+### Which tokenizer should I use for Sri Lankan Tamil text?
+The SLTC tokenizer (48,000 pieces) needs 1.72 tokens per word on held-out Sri Lankan text, fewer than the 15 reference tokenizers we measured, and it never splits inside a Tamil letter unit (akshara). The gain is small: on Indian news two tokenizers trained on Indian text are 3–4% shorter.
+
+### How much Sri Lankan Tamil is in existing Tamil web datasets?
+About 9–12% of the Tamil words in FineWeb2, HPLT v2 and GlotCC come from Sri Lankan or diaspora sites. None of these datasets labels that text, so it cannot be selected or weighted. The site labels were compiled with model assistance and were checked by the authors, who are native speakers of Sri Lankan Tamil. Many small sites are offline, so sites run in Sri Lanka and by the diaspora are counted together.
+
+### Do quality filters treat Sri Lankan Tamil fairly?
+Not in our measurements. A perplexity filter trained on Tamil Wikipedia removes Sri Lankan news 3.0–5.6 times as often as Indian news, depending on the cut-off.
+
+### How do I load SLTC in Python?
+After your access request is approved, log in to Hugging Face and call load_dataset("Luxshan/sl-tamil-corpus", split="train") from the datasets library. Configurations such as "open" or "northern" load one tier or one stratum.
+
+### What licence does SLTC use? Can I use it commercially?
+SLTC is shared under the SLTC Research Access Terms v1.0 for non-commercial research and education only. Commercial use and redistribution of the text are not allowed. Open-tier items keep their own licences, such as CC BY-SA 4.0, which are recorded per document.
+
+### Does SLTC cover spoken or colloquial Sri Lankan Tamil?
+No. SLTC is written text, and 81% of its words are news. Everyday typed Tamil, speech and dialect writing are mostly outside it, so tools trained on it work best on formal text.
+
+### How do I cite SLTC?
+Cite the paper "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data" by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltc.
+
+## How to cite
+Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. https://luxshan2000.github.io/sri-lankan-tamil-corpus/
+
+```bibtex
+@misc{thavarasa2026sltc,
+  title         = {{SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data}},
+  author        = {Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
+  year          = {2026},
+  howpublished  = {\url{https://huggingface.co/datasets/Luxshan/sl-tamil-corpus}}
+}
+```

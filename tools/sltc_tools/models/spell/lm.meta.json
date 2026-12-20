@@ -1,0 +1,32 @@
+{
+ "vocab": 1302370,
+ "stream_tokens": 68066325,
+ "unk_rate": 0.0216,
+ "bigrams_all": 18641239,
+ "bigrams_kept": 4798526,
+ "min_bigram": 2,
+ "alpha": 0.4,
+ "lm_rate": {
+  "news_strata": 0.2,
+  "official": 0.4,
+  "other": 1.0
+ },
+ "lm_tokens_by_stratum": {
+  "education": 1783012,
+  "heritage": 1392587,
+  "literature": 857980,
+  "official": 8159515,
+  "reference": 1301077,
+  "culture": 1441107,
+  "diaspora": 12110625,
+  "eastern": 2608843,
+  "muslim": 7237570,
+  "national": 15328766,
+  "northern": 4366904,
+  "religion": 921506,
+  "upcountry": 1279283
+ },
+ "release": "sltc-v1.0",
+ "split": "spell-split-v2 (2026-12-07, sltc-v1.0)",
+ "seconds": 28
+}

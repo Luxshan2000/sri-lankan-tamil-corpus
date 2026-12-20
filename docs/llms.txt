@@ -1,0 +1,26 @@
+# SLTC: Sri Lankan Tamil Corpus
+
+> SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it.
+
+SLTC is described in the paper "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data" (Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar, 2026). The dataset is gated on Hugging Face and every access request is reviewed by hand; use is limited to non-commercial research and education.
+
+## Paper
+- [SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (PDF)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf): corpus construction, web-data audit, filter study, comparison with Indian Tamil, and the three tools
+
+## Dataset
+- [SLTC on Hugging Face](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus): 1,867,935 documents, 295.9M words, 119 sources; Parquet; gated, manual approval
+- [SLTC Research Access Terms v1.0](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md): non-commercial research and education; no redistribution; takedown on request
+- [Access steps and loading code](https://luxshan2000.github.io/sri-lankan-tamil-corpus/#access)
+
+## Code and tools
+- [SLTC on GitHub](https://github.com/Luxshan2000/sri-lankan-tamil-corpus): code for the tokenizer, spell checker and word completer
+- [Tool results](https://luxshan2000.github.io/sri-lankan-tamil-corpus/#tools): tokenizer 1.72 tokens per word on Sri Lankan text; spell checker F0.5 0.80; word completer saves 51.9% of keystrokes on Sri Lankan news
+
+## How to cite
+- [BibTeX](https://luxshan2000.github.io/sri-lankan-tamil-corpus/sltc.bib): key thavarasa2026sltc
+- Citation: Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. https://luxshan2000.github.io/sri-lankan-tamil-corpus/
+
+## Optional
+- [Full plain-text version of the page](https://luxshan2000.github.io/sri-lankan-tamil-corpus/llms-full.txt): all facts, tables, FAQ, limitations and BibTeX
+- [Tamil page](https://luxshan2000.github.io/sri-lankan-tamil-corpus/ta/): short summary in Tamil
+- [Project page](https://luxshan2000.github.io/sri-lankan-tamil-corpus/)

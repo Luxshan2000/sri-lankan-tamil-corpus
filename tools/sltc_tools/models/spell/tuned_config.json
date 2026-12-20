@@ -1,0 +1,20 @@
+{
+ "config": {
+  "min_count": 3,
+  "min_cand_count": 20,
+  "max_cost": 1.8,
+  "K": 3.0,
+  "margin_nonword": 2.0,
+  "margin_rare": 4.0,
+  "trusted_count": 200,
+  "in_protect_count": 10,
+  "accept_sandhi": true,
+  "len_bonus": 0.25,
+  "report_unknown": false,
+  "n_suggestions": 5,
+  "use_morph": false,
+  "morph_dir": null
+ },
+ "objective": "pooled correction F0.5 on the SL dev outlets; in_protect_count by the mean of SL-dev and IN-dev F0.5",
+ "dev_objective": 0.7955
+}

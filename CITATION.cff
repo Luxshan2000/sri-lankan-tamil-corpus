@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use SLTC, its findings or its tools, please cite the paper below."
+title: "SLTC: Sri Lankan Tamil Corpus, Tamil tokenizer, spell checker and word completer"
+type: software
+version: 1.0.0
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/Luxshan2000/sri-lankan-tamil-corpus"
+url: "https://luxshan2000.github.io/sri-lankan-tamil-corpus/"
+abstract: >-
+  SLTC is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents,
+  295.9 million words, 119 sources). This repository holds a Tamil tokenizer, spell checker
+  and word completer trained on it, a summary of the analysis, and the project page.
+keywords:
+  - Sri Lankan Tamil
+  - Tamil corpus
+  - Tamil dataset
+  - Tamil tokenizer
+  - Tamil spell checker
+  - Tamil word completion
+  - language varieties
+authors: &authors
+  - given-names: Luxshan
+    family-names: Thavarasa
+    affiliation: "Independent Researcher"
+  - given-names: Krishnakumar
+    family-names: Lainitha
+    affiliation: "Independent Researcher"
+  - given-names: Sivasuthan
+    family-names: Sukumar
+    affiliation: "Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka"
+  - given-names: Piratheepan
+    family-names: Mathivathanan
+    affiliation: "Department of Electrical and Electronic Engineering, University of Peradeniya, Sri Lanka"
+  - given-names: Jubeerathan
+    family-names: Thevakumar
+    affiliation: "Department of Computer Science and Engineering and Department of Information Technology, University of Moratuwa, Sri Lanka"
+preferred-citation:
+  type: article
+  title: "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data"
+  authors: *authors
+  year: 2026
+  url: "https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf"
+  # arXiv: add "identifiers" with the arXiv DOI or URL when the preprint is online.

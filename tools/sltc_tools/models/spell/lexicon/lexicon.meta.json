@@ -1,0 +1,12 @@
+{
+ "split": "spell-split-v2 (2026-12-07, sltc-v1.0)",
+ "sl_tokens": 239287304,
+ "in_tokens": 28099502,
+ "min_total": 2,
+ "raw_meta": {
+  "SL_docs": 1462370,
+  "SL_tokens": 241956356,
+  "IN_docs": 171002,
+  "IN_tokens": 28325813
+ }
+}

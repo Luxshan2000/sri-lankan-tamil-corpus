@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://luxshan2000.github.io/sri-lankan-tamil-corpus/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://luxshan2000.github.io/sri-lankan-tamil-corpus/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://luxshan2000.github.io/sri-lankan-tamil-corpus/ta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://luxshan2000.github.io/sri-lankan-tamil-corpus/"/>
+  </url>
+  <url>
+    <loc>https://luxshan2000.github.io/sri-lankan-tamil-corpus/ta/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://luxshan2000.github.io/sri-lankan-tamil-corpus/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://luxshan2000.github.io/sri-lankan-tamil-corpus/ta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://luxshan2000.github.io/sri-lankan-tamil-corpus/"/>
+  </url>
+  <url>
+    <loc>https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+</urlset>

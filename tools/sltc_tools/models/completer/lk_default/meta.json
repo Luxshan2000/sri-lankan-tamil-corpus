@@ -1,0 +1,38 @@
+{
+ "format": "sltc-complete-ngram-v1",
+ "order": 3,
+ "n_words": 300000,
+ "specials": [
+  "<s>",
+  "<unk>",
+  "<num>",
+  "<lat>"
+ ],
+ "discounts": {
+  "D1": 0.24596774193548387,
+  "D2": 0.755423717718127,
+  "D3": 0.7623065452321435
+ },
+ "min_count": 2,
+ "max_vocab": 300000,
+ "corpora": {
+  "sl": {
+   "weight": 1.0,
+   "tokens": 127397187
+  }
+ },
+ "n_types": 2968230,
+ "n_types_min_count": 1269492,
+ "vocab_token_share": 0.9559916652013458,
+ "n_bigrams_unpruned": 23722679,
+ "n_trigrams_unpruned": 59647874,
+ "seed": "20261130",
+ "t2": 8,
+ "t3": 20,
+ "n_bigrams": 1602901,
+ "n_trigrams": 363027,
+ "n_tri_contexts": 121760,
+ "bytes": 27831002,
+ "release": "SLTC v1.0",
+ "name": "lk_default"
+}
