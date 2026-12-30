@@ -20,9 +20,9 @@ text is absorbed into "Tamil", and its absence cannot be seen, measured or corre
    privacy filtering and rights tiers.
 2. **Present but unlabelled**: Sri Lankan and diaspora sites supply 9–12% of the Tamil words in
    three multilingual web corpora, and none labels this text. Quality filters based on reference language
-   models remove Sri Lankan news 3.0–5.6 times as often as Indian news.
-3. **Modest globally, categorical locally**: word divergence between the countries is 1.1–1.9 times
-   the within-country baseline, but words for shared referents and four families of conventions
+   models, re-implemented with 4-gram reference models, remove Sri Lankan news 3.0–5.6 times as often as Indian news.
+3. **Modest globally, near-categorical locally**: word divergence between the countries is 1.1–1.9 times
+   the within-country baseline, but most words for shared referents and four families of conventions
    separate the countries' outlets. The signal passes masking controls with decision rules fixed
    in advance (pre-registered).
 4. **Three tools** trained on SLTC: a tokenizer, a spell checker and a word completer that treat
@@ -48,9 +48,10 @@ For reference, Sri Lanka has at most about 7% of Tamil speakers. Sri Lankan web 
 not scarce relative to its speakers. But no corpus labels it, about 80% of it is news, and the
 three corpora share few of its URLs. Provenance is also not variety: diaspora networks publish
 Indian entertainment copy, and Sri Lankan outlets carry wire and translated copy. Site labels were
-compiled with model assistance and checked by the authors, who are native speakers of Sri Lankan
-Tamil. Many small sites are offline, so sites run in Sri Lanka and by the diaspora are counted
-together.
+compiled with model assistance. The authors, who are native speakers of Sri Lankan Tamil, checked
+339 of them after the analysis. Of the 260 checked sites labelled Sri Lankan or diaspora, they
+confirmed 99, moved 4 to Indian and could not confirm where 157 are run, mostly because the sites
+are offline. Without these sites the share is 5.6–8.0% instead of 9–12%.
 
 ## Quality filters remove Sri Lankan news first
 
@@ -70,7 +71,7 @@ Indian news crawled under the same policy (22,670 documents), with equal weight 
 
 The removed Sri Lankan items that were sampled were ordinary news reports.
 
-## Modest globally, categorical locally
+## Modest globally, near-categorical locally
 
 ![Three panels comparing news outlet groups: (a) character 3-gram divergence, where cross-country pairs diverge only modestly more; (b) divergence in the choice between Sri Lankan and Indian forms of the same concepts, with two near-categorical blocks; (c) share of the Sri Lankan form per concept for Sri Lankan and Indian outlet groups.](images/sri-lankan-vs-indian-tamil-divergence.png)
 
@@ -83,9 +84,10 @@ Indian–Indian divergence (word Jensen–Shannon divergence). The factor is 1.6
 measure. The ratio grows with sample size, so 1.28 belongs to the paper's 20,000-word design. It is
 a modest excess, not a fixed size of the difference.
 
-**Categorical locally.** For *same-referent concepts*, things that are the same in both countries
-where only the word differs, the typical Sri Lankan outlet uses the Sri Lankan form at rates from
-0.23 to 0.99, and the typical Indian outlet at most 0.02.
+**Near-categorical locally.** For *same-referent concepts*, things that are the same in both countries
+where only the word differs, the typical Sri Lankan outlet uses the Sri Lankan form at a rate of
+0.75 or more (to two decimals) for 10 of the 13 measured concepts, and the typical Indian outlet at most 0.02. Three
+concepts are mixed inside Sri Lankan news: *rupee* (0.66), *patient* (0.59) and *officer* (0.23).
 
 | Concept | Sri Lankan form | Indian form | SL / IN |
 |---|---|---|---|
@@ -107,7 +109,7 @@ where only the word differs, the typical Sri Lankan outlet uses the Sri Lankan f
 *SL / IN*: share of a concept's occurrences in the Sri Lankan form, for a typical Sri Lankan and a
 typical Indian outlet group (mixed-effects model). \*: listed before any data were inspected. The
 pairs were compiled with model assistance and checked by the authors, who are native speakers of
-Sri Lankan Tamil.
+Sri Lankan Tamil, after the analysis.
 
 **Four families of conventions.** Of 113 pre-declared features of spelling, vocabulary and
 morphology, 61 pass a rule that requires significance across outlets, a margin over random
@@ -231,8 +233,8 @@ usage are in the [README](README.md#tools).
 - **Scope.** The analysis measures edited news from 2019–2026. Colloquial writing, literature and
   speech are outside its claims, and the divergence there is likely larger. Official text is
   partly translated from Sinhala and is not used in the variety analyses.
-- **Composition.** SLTC is not a balanced sample of Sri Lankan Tamil writing: 81% of its words come
-  from news outlets. Literature, religious and educational writing are small, and the Eastern and
+- **Composition.** SLTC is not a balanced sample of Sri Lankan Tamil writing: 87% of its words are in
+  the news strata, and 81% come from sources whose genre is news. Literature, religious and educational writing are small, and the Eastern and
   Upcountry strata rest on few outlets. Sources that opt out of AI training or require permission
   are absent, so the corpus over-represents outlets that publish openly on the web.
 - **Labels.** Labels are assigned per outlet. The *variety* label needs positive evidence and errs
@@ -241,8 +243,10 @@ usage are in the [README](README.md#tools).
   is flagged but not corrected.
 - **Lists.** The concept pairs, convention features, web-audit site labels, referent terms,
   masking gazetteer, outlet tiers and translation formulae were compiled with model assistance. The
-  authors, who are native speakers of Sri Lankan Tamil, checked them. Independent annotators did not check them, and the event pairs and
-  the spell checker's test items were not checked.
+  authors, who are native speakers of Sri Lankan Tamil, checked them after the confirmatory analysis and left them
+  unchanged. They judged 11 of 78 convention pairs not equivalent, were unsure of or disagreed with 6 of 21 outlet
+  tiers, and read 6 of 13 translation formulae as not typical of translated text. Independent annotators did not check the
+  lists, and the event pairs and the spell checker's test items were not checked.
 - **Tools.** The tools were compared only with simple baselines and reference tokenizers. The spell
   checker's test errors are synthetic, and no person typed with the completer.
 - **Absence claims** ("to our knowledge") rest on targeted searches, not exhaustive surveys.

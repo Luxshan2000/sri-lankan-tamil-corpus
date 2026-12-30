@@ -33,7 +33,7 @@ itself is on Hugging Face.
 | Words | 295.9 million |
 | Sources | 119 |
 | Strata | 13 (6 news strata, official text, 6 smaller strata) |
-| Share of words from news outlets | 81% |
+| Share of words in the news strata | 87% |
 | Share of words labelled *variety* (Sri Lankan Tamil writing) | 57% |
 | Snapshot | 7 December 2026 |
 
@@ -48,7 +48,8 @@ is gated, and every access request is reviewed by hand.
    your project.
 3. Accept the [SLTC Research Access Terms v1.0](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md):
    non-commercial research or education only, no redistribution of the text, deletion of items
-   removed on a takedown notice, and citation of the paper.
+   removed on a takedown notice, citation of the paper, no attempt to identify or profile people
+   named in the corpus, and lawful use in your own country.
 4. Wait for review. This can take several days, and a request may be declined, for example when
    the intended use is commercial or unclear.
 
@@ -68,11 +69,12 @@ appear on both sides.
 
 - **Present but unlabelled.** Sri Lankan and diaspora sites supply 9–12% of the Tamil words in
   FineWeb2, HPLT v2 and GlotCC, close to Sri Lanka's share of Tamil speakers, but none of these
-  corpora labels this text.
-- **Filtered first.** Quality filters based on reference language models remove Sri Lankan news
-  3.0–5.6 times as often as Indian news.
-- **Modest globally, categorical locally.** Over all words, Sri Lankan and Indian news differ
-  modestly (1.1–1.9 times the within-country divergence, depending on sample size). For words for shared things, such as
+  corpora labels this text. Without the sites whose base the authors could not confirm, the share
+  is 5.6–8.0%.
+- **Filtered first.** Quality filters based on reference language models, which we re-implemented with
+  4-gram reference models, remove Sri Lankan news 3.0–5.6 times as often as Indian news.
+- **Modest globally, near-categorical locally.** Over all words, Sri Lankan and Indian news differ
+  modestly (1.1–1.9 times the within-country divergence, depending on sample size). For most words for shared things, such as
   *police* (பொலிஸ் / போலீஸ்), *hospital* (வைத்தியசாலை / மருத்துவமனை) and *school*
   (பாடசாலை / பள்ளி), and for four families of conventions, the two countries' outlets almost never
   agree.
@@ -127,8 +129,8 @@ Ids 0–4 are `<pad>`, `<unk>`, `<s>`, `</s>` and `<mask>`; ids 5–68 are reser
 ### Tamil spell checker
 
 Repair rules for encoding errors, a word list built from SLTC and a word-bigram language model. It
-is built for precision: it flags a word only when it is confident. Sri Lankan forms are never
-flagged, and Indian spellings are accepted.
+is built for precision: it flags a word only when it is confident. It is built not to flag Sri Lankan
+forms, and it accepts Indian spellings.
 
 ```python
 from sltc_tools.spell import check
@@ -188,7 +190,8 @@ On held-out Sri Lankan (SL) and Indian (IN) outlets (paper, Section 7 and Append
 | | Indian-trained | 31.7 | **44.8** |
 
 Tokenizer values are means over outlet groups. Completer values are for news, with three
-suggestions. Our tools are trained on SLTC only.
+suggestions. Our tools are trained on SLTC. The spell checker's word list also counts word forms
+from Indian text, so that it accepts Indian spellings.
 
 - The tokenizer needs fewer tokens per word on Sri Lankan text than all 15 reference tokenizers,
   which split inside an akshara at 3.8–47.6% of their boundaries. On Indian news, two tokenizers
@@ -210,7 +213,7 @@ suggestions. Our tools are trained on SLTC only.
   its evaluation simulates a user.
 - The concept pairs, convention features and site labels used in the analysis were compiled with
   model assistance. The authors, who are native speakers of Sri Lankan Tamil, checked the
-  lists and labels. No independent annotators were used.
+  lists and labels after the analysis. No independent annotators were used.
 
 More limitations are listed in [ANALYSIS.md](ANALYSIS.md#limitations) and in the paper.
 
@@ -245,8 +248,10 @@ GitHub also reads [CITATION.cff](CITATION.cff) ("Cite this repository").
 - **Dataset**: [SLTC Research Access Terms v1.0](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md)
   on Hugging Face. Open-tier items keep their own licences.
 
-To report a problem, ask for removal of an item or ask a question, please open an
-[issue](https://github.com/Luxshan2000/sri-lankan-tamil-corpus/issues).
+To report a problem or ask a question, please open an
+[issue](https://github.com/Luxshan2000/sri-lankan-tamil-corpus/issues). To ask for removal of an item,
+or for anything that concerns personal data, write to the first author at the e-mail address on the first
+page of the paper. Use a public issue only if the request contains nothing private.
 
 ## Authors
 

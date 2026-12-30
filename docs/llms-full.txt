@@ -39,12 +39,12 @@ Authors (in order):
 5. Jubeerathan Thevakumar (Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka; Department of Information Technology, University of Moratuwa, Sri Lanka)
 
 ## Abstract
-Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both varieties one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a corpus of Sri Lankan Tamil with 295.9M words from 119 sources. It covers regional, community and Sri Lankan Tamil diaspora news, and parliamentary, official, religious and heritage text, and records each document's source. We report three findings. First, Sri Lankan and diaspora sites supply 9–12% of Tamil words in three multilingual web corpora (FineWeb2, HPLT v2, GlotCC), close to Sri Lanka's speaker share, yet none labels this text. Second, quality filters, which discard text that a reference language model finds unusual, remove Sri Lankan news 3.0–5.6× as often as Indian news in our re-implementation. Third, in news writing the two varieties differ modestly overall. They differ almost categorically in words for shared referents, such as police and hospital, and in four families of conventions: loan spelling, word-initial vowels, formal vocabulary and grammatical markers. A classifier separates the varieties on unseen outlets after names, institutions and these words are masked (macro-F1 0.97), although a topic effect is not ruled out. We release our corpus, SLTC, with a tokenizer, a spell checker and a word completer trained on it.
+Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a corpus of Sri Lankan Tamil with 295.9M words from 119 sources. It covers regional, community and Sri Lankan Tamil diaspora news, and parliamentary, official, religious and heritage text, and records each document's source. We report three findings. First, Sri Lankan and diaspora sites supply 9–12% of Tamil words in three multilingual web corpora (FineWeb2, HPLT v2, GlotCC), close to Sri Lanka's speaker share, yet none labels this text. Second, quality filters, which discard text that a reference language model finds unusual, remove Sri Lankan news 3.0–5.6× as often as Indian news when we re-implement them with 4-gram reference models. Third, in news writing the two varieties differ modestly overall. The difference is near-categorical for most words that name shared referents, such as police and hospital, and in four families of conventions: loan spelling, word-initial vowels, formal vocabulary and grammatical markers. A classifier separates the varieties on unseen outlets after names, institutions and these words are masked (macro-F1 0.97), although a topic effect is not ruled out. We release our corpus, SLTC, with a tokenizer, a spell checker and a word completer trained on it.
 
 ## Key findings
 1. Sri Lankan Tamil is in web data, but unlabelled. Sri Lankan and diaspora sites supply 10.8%, 9.4% and 11.7% of the Tamil words in FineWeb2, HPLT v2 and GlotCC. That is close to Sri Lanka's share of Tamil speakers (at most about 7%). Indian sites supply 46–60%. None of the three corpora labels which text is Sri Lankan.
 2. Quality filters remove Sri Lankan news more often. A perplexity filter trained on Tamil Wikipedia removes Sri Lankan news 3.0–5.6 times as often as Indian news at the cut-offs used by CCNet, CulturaX and Sangraha. A filter that drops 10% of a balanced pool removes 16.6% of Sri Lankan news and 3.4% of Indian news. A Tamil stop-word rule rejects 24% of Sri Lankan and 5% of Indian documents.
-3. The two varieties differ modestly overall, but almost categorically in a few places. Over all words, divergence between Sri Lankan and Indian news outlets is 1.28 times the divergence between outlets of the same country. But for words that name the same thing in both countries, and for four families of conventions, the two countries' outlets almost never agree (examples).
+3. The two varieties differ modestly overall, but near-categorically in a few places. Over all words, divergence between Sri Lankan and Indian news outlets is 1.28 times the divergence between outlets of the same country. But for most words that name the same thing in both countries, and for four families of conventions, the two countries' outlets almost never agree (examples).
 4. The difference is more than a word list. A classifier tested on outlets it never saw separates the varieties with macro-F1 0.97 after names, institutions and the concept words are masked. The control score is 0.54 at most. Scores this close to 1 may partly reflect topic and source format.
 5. Most of SLTC is new to open web corpora. 90.4% of SLTC's words are at web addresses that none of the three multilingual web corpora holds.
 
@@ -109,7 +109,7 @@ Table 4. Four families of conventions (SL / IN: median share of the Sri Lankan f
 | Tamil coinages over Hindustani loans | முறைப்பாடு, பிணை, சட்டமூலம் | புகார், ஜாமீன், மசோதா | complaint, bail, bill | 0.86 / 0.05 |
 | Present tense | -கின்றது | -கிறது |  | 0.56 / 0.04 |
 | Nominaliser (per 10k words) | -ப்பட்டமை, -ந்தமை | -அது, என்பது |  | 10.1 / 0.0 |
-Lists were compiled with model assistance and checked by the authors, who are native speakers of Sri Lankan Tamil.
+Lists were compiled with model assistance and checked by the authors, who are native speakers of Sri Lankan Tamil, after the analysis. Without the sites whose base the authors could not confirm, the Sri Lankan share of web text is 5.6–8.0%.
 
 ## Tools trained on SLTC
 One Tamil tool each, no variety switch; trained on Sri Lankan text, accept Indian spellings, tested on unseen outlets of both countries; laptop CPU.
@@ -195,7 +195,7 @@ sltc-tools complete "யாழ்ப்பாணம் மாவட்ட செ
 Hugging Face id: Luxshan/sl-tamil-corpus (gated; every request reviewed by hand).
 1. Sign in to Hugging Face and open the SLTC dataset page.
 2. Fill in the access form: your name, affiliation, country, intended use and a short description of your project.
-3. Confirm the four conditions: non-commercial research or education use only; no redistribution of the text; deletion of items removed on a takedown notice; citation of the SLTC paper.
+3. Confirm the conditions: non-commercial research or education use only; no redistribution of the text; deletion of items removed on a takedown notice; citation of the SLTC paper; no attempt to identify or profile people named in the corpus; lawful use in your own country.
 4. Wait for review. Every request is reviewed by hand, which can take several days. A request may be declined, for example when the intended use is commercial or unclear.
 
 ```python
@@ -216,13 +216,13 @@ Split by source_id (outlet) when you make training and test splits.
 - Research tier (gated_research): 1,814,431 documents, 266.0M words; news and modern writing; copyright stays with publishers and authors.
 - Open tier (open): 49,397 documents, 29.0M words; official texts, public-domain books, Wikimedia and openly licensed e-books; each item keeps its own licence; served from the same gated dataset.
 - Undecided tier: 4,107 documents, 0.9M words; treated like the research tier.
-- Takedown: Community tab of the dataset or the GitHub issue tracker. Tiers are the authors' conservative reading, not legal advice.
+- Takedown: write to the authors (address on the paper), or use the Community tab of the dataset or the GitHub issue tracker. The texts are reproduced as their sources published them, without warranty or endorsement. Tiers are the authors' conservative reading, not legal advice.
 
 ## Limitations
 - SLTC is written text, and 81% of its words are news. It is not a balanced sample of Sri Lankan Tamil writing. Colloquial writing, literature and speech are outside the paper's claims.
 - Official text (Acts, Bills, Gazettes) is partly translated from Sinhala (19.7M words) and is not used in the variety analyses.
 - Eastern, Upcountry and Muslim-community strata rest on few outlets, so results within Sri Lanka are descriptive.
-- The concept pairs, convention features, web-audit site labels and outlet labels were compiled with model assistance. The authors, who are native speakers of Sri Lankan Tamil, checked the word lists, outlet labels and site labels, but independent annotators did not. The spell checker's test items were not checked.
+- The concept pairs, convention features, web-audit site labels and outlet labels were compiled with model assistance. The authors, who are native speakers of Sri Lankan Tamil, checked the word lists, outlet labels and site labels after the confirmatory analysis, but independent annotators did not. The spell checker's test items were not checked.
 - Classifier scores near 1 may partly reflect topic and source format rather than variety.
 - The tools were compared only with simple baselines and reference tokenizers, not with other Tamil spell checkers, keyboards or large language models.
 - Sources that opt out of AI training or require permission are absent, so the corpus over-represents outlets that publish openly on the web.
@@ -245,7 +245,7 @@ SLTC is on Hugging Face as Luxshan/sl-tamil-corpus. Access is gated: you sign in
 Both use one written standard, and most words are shared. The clearest differences are words for the same thing: Sri Lankan outlets write பொலிஸ் (police), வைத்தியசாலை (hospital), பாடசாலை (school) and திகதி (date), where Indian outlets write போலீஸ் or காவல்துறை, மருத்துவமனை, பள்ளி and தேதி. Sri Lankan outlets also spell English loans differently (ஒக்டோபர், October), add an initial இ before ர and ல (இராணுவம், army), and use the present-tense form -கின்றது where Indian outlets use -கிறது.
 
 ### Is there a Tamil spell checker that accepts Sri Lankan spellings?
-Yes. The SLTC spell checker is built from Sri Lankan Tamil text and also accepts Indian spellings. On held-out Sri Lankan outlets it reaches a correction F0.5 of 0.80, against 0.59 for a frequency dictionary built from the same text. It still misses 31% of errors. The test errors are synthetic and were not validated by native speakers, and it was not compared with other Tamil spell checkers.
+Yes. The SLTC spell checker is built from Sri Lankan Tamil text and also accepts Indian spellings, because its word list counts word forms from Indian text too. On held-out Sri Lankan outlets it reaches a correction F0.5 of 0.80, against 0.59 for a frequency dictionary built from the same text. It still misses 31% of errors. The test errors are synthetic and were not validated by native speakers, and it was not compared with other Tamil spell checkers.
 
 ### Is there Tamil word prediction or autocomplete for Sri Lankan Tamil?
 Yes. The SLTC word completer shows three suggestions per keystroke. In a typing simulation it saves 51.9% of keystrokes on Sri Lankan news and 38.3% on other Sri Lankan text. The model is 28 MB and answers in under 0.5 ms. No person typed in the evaluation.
@@ -254,7 +254,7 @@ Yes. The SLTC word completer shows three suggestions per keystroke. In a typing 
 The SLTC tokenizer (48,000 pieces) needs 1.72 tokens per word on held-out Sri Lankan text, fewer than the 15 reference tokenizers we measured, and it never splits inside a Tamil letter unit (akshara). The gain is small: on Indian news two tokenizers trained on Indian text are 3–4% shorter.
 
 ### How much Sri Lankan Tamil is in existing Tamil web datasets?
-About 9–12% of the Tamil words in FineWeb2, HPLT v2 and GlotCC come from Sri Lankan or diaspora sites. None of these datasets labels that text, so it cannot be selected or weighted. The site labels were compiled with model assistance and were checked by the authors, who are native speakers of Sri Lankan Tamil. Many small sites are offline, so sites run in Sri Lanka and by the diaspora are counted together.
+About 9–12% of the Tamil words in FineWeb2, HPLT v2 and GlotCC come from Sri Lankan or diaspora sites. None of these datasets labels that text, so it cannot be selected or weighted. The site labels were compiled with model assistance and were checked by the authors, who are native speakers of Sri Lankan Tamil. After the analysis they checked 339 sites. Of the 260 checked sites labelled Sri Lankan or diaspora, they confirmed 99 and could not confirm where 157 are run, mostly because the sites are offline. Without these sites the share is 5.6–8.0%.
 
 ### Do quality filters treat Sri Lankan Tamil fairly?
 Not in our measurements. A perplexity filter trained on Tamil Wikipedia removes Sri Lankan news 3.0–5.6 times as often as Indian news, depending on the cut-off.
