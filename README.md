@@ -4,7 +4,6 @@
 [![Paper (PDF)](https://img.shields.io/badge/paper-PDF-b31b1b)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf)
 [![Project page](https://img.shields.io/badge/project-page-blue)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/)
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
-[![tests](https://github.com/Luxshan2000/sri-lankan-tamil-corpus/actions/workflows/tests.yml/badge.svg)](https://github.com/Luxshan2000/sri-lankan-tamil-corpus/actions/workflows/tests.yml)
 
 SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil. It holds
 1,867,935 documents and 295.9 million words from 119 sources in 13 strata: regional, community and
