@@ -1,7 +1,7 @@
 # SLTC analysis in brief
 
 This is a summary of the analysis in the paper
-[SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf).
+[SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data](https://arxiv.org/abs/2612.48813).
 All numbers come from the paper and the dataset card. The paper gives the methods, the confidence
 intervals and the appendices.
 

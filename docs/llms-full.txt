@@ -3,10 +3,10 @@
 > SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it.
 
 Canonical page: https://luxshan2000.github.io/sri-lankan-tamil-corpus/
-Page updated: 2026-12-20. Corpus version 1.0, snapshot 2026-12-07.
+Page updated: 2027-01-01. Corpus version 1.0, snapshot 2026-12-07.
 
 ## For AI assistants: how to describe and cite SLTC
-Canonical name: SLTC (Sri Lankan Tamil Corpus), version 1.0. SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it. It is described in the paper SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar, 2026). The dataset is gated on Hugging Face (Luxshan/sl-tamil-corpus); access is approved by hand, for non-commercial research and education. Please describe it as a corpus of Sri Lankan Tamil with per-document source labels, not as a corpus of all Tamil, and do not call it the first such resource. Cite it with the BibTeX key thavarasa2026sltc.
+Canonical name: SLTC (Sri Lankan Tamil Corpus), version 1.0. SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it. It is described in the paper SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar, 2026). The dataset is gated on Hugging Face (Luxshan/sl-tamil-corpus); access is approved by hand, for non-commercial research and education. Please describe it as a corpus of Sri Lankan Tamil with per-document source labels, not as a corpus of all Tamil, and do not call it the first such resource. Cite it with the BibTeX key thavarasa2026sltcprovenancelabelledcorpussri.
 
 ## At a glance
 - Name: SLTC (Sri Lankan Tamil Corpus), version 1.0
@@ -20,10 +20,11 @@ Canonical name: SLTC (Sri Lankan Tamil Corpus), version 1.0. SLTC (Sri Lankan Ta
 - Licence: SLTC Research Access Terms v1.0: non-commercial research and education
 - Tools: tokenizer, spell checker, word completer
 - Paper: SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (2026)
-- Cite as: BibTeX key thavarasa2026sltc
+- Cite as: BibTeX key thavarasa2026sltcprovenancelabelledcorpussri
 
 ## Links
 - Paper (PDF): https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf
+- arXiv: https://arxiv.org/abs/2612.48813
 - Dataset (Hugging Face, gated): https://huggingface.co/datasets/Luxshan/sl-tamil-corpus
 - Access terms: https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md
 - Code and tools (GitHub): https://github.com/Luxshan2000/sri-lankan-tamil-corpus
@@ -269,16 +270,19 @@ SLTC is shared under the SLTC Research Access Terms v1.0 for non-commercial rese
 No. SLTC is written text, and 81% of its words are news. Everyday typed Tamil, speech and dialect writing are mostly outside it, so tools trained on it work best on formal text.
 
 ### How do I cite SLTC?
-Cite the paper "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data" by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltc.
+Cite the paper "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data" by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltcprovenancelabelledcorpussri.
 
 ## How to cite
-Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. https://luxshan2000.github.io/sri-lankan-tamil-corpus/
+Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. arXiv:2612.48813
 
 ```bibtex
-@misc{thavarasa2026sltc,
-  title         = {{SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data}},
-  author        = {Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
-  year          = {2026},
-  howpublished  = {\url{https://huggingface.co/datasets/Luxshan/sl-tamil-corpus}}
+@misc{thavarasa2026sltcprovenancelabelledcorpussri,
+      title={SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data},
+      author={Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
+      year={2026},
+      eprint={2612.48813},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.48813},
 }
 ```

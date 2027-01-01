@@ -39,7 +39,7 @@ sltc-tools = "sltc_tools.__main__:main"
 Homepage = "https://luxshan2000.github.io/sri-lankan-tamil-corpus/"
 Repository = "https://github.com/Luxshan2000/sri-lankan-tamil-corpus"
 Dataset = "https://huggingface.co/datasets/Luxshan/sl-tamil-corpus"
-Paper = "https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf"
+Paper = "https://arxiv.org/abs/2612.48813"
 Issues = "https://github.com/Luxshan2000/sri-lankan-tamil-corpus/issues"
 
 [build-system]

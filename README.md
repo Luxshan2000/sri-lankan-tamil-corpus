@@ -1,7 +1,7 @@
 # SLTC: Sri Lankan Tamil Corpus, Tamil Tokenizer, Spell Checker and Word Completer
 
 [![Dataset on Hugging Face](https://img.shields.io/badge/dataset-Hugging%20Face-yellow)](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus)
-[![Paper (PDF)](https://img.shields.io/badge/paper-PDF-b31b1b)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.48813-b31b1b)](https://arxiv.org/abs/2612.48813)
 [![Project page](https://img.shields.io/badge/project-page-blue)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/)
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
 
@@ -17,10 +17,8 @@ itself is on Hugging Face.
 
 ![Overview of SLTC: 119 sources are collected and cleaned into SLTC v1.0; the corpus trains a tokenizer, a spell checker and a word completer, and is used with three multilingual web corpora and Indian news to measure a web audit, filter bias, divergence and controls.](images/sltc-overview.png)
 
-<!-- arXiv: add the arXiv link here (and in CITATION.cff) when the preprint is online. -->
-
 - **Dataset:** [huggingface.co/datasets/Luxshan/sl-tamil-corpus](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus) (gated, access approved by hand)
-- **Paper:** [SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf)
+- **Paper:** [SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data](https://arxiv.org/abs/2612.48813) (arXiv:2612.48813; [PDF](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf))
 - **Project page:** [luxshan2000.github.io/sri-lankan-tamil-corpus](https://luxshan2000.github.io/sri-lankan-tamil-corpus/) (English and [Tamil](https://luxshan2000.github.io/sri-lankan-tamil-corpus/ta/))
 - **Analysis in brief:** [ANALYSIS.md](ANALYSIS.md)
 
@@ -229,11 +227,14 @@ SLTC என்பது இலங்கைத் தமிழ் எழுத்
 If you use the corpus, the findings or the tools, please cite the paper:
 
 ```bibtex
-@misc{thavarasa2026sltc,
-  title         = {{SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data}},
-  author        = {Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
-  year          = {2026},
-  howpublished  = {\url{https://huggingface.co/datasets/Luxshan/sl-tamil-corpus}}
+@misc{thavarasa2026sltcprovenancelabelledcorpussri,
+      title={SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data},
+      author={Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
+      year={2026},
+      eprint={2612.48813},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.48813},
 }
 ```
 

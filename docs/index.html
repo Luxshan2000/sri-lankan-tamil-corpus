@@ -32,12 +32,13 @@
 <meta name="citation_author" content="Thevakumar, Jubeerathan">
 <meta name="citation_author_institution" content="Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka">
 <meta name="citation_author_institution" content="Department of Information Technology, University of Moratuwa, Sri Lanka">
-<meta name="citation_publication_date" content="2026">
-<meta name="citation_online_date" content="2026">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
 <meta name="citation_pdf_url" content="https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf">
 <meta name="citation_abstract_html_url" content="https://luxshan2000.github.io/sri-lankan-tamil-corpus/">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="Sri Lankan Tamil corpus; Sri Lankan Tamil dataset; Tamil corpus; Tamil dataset; Tamil spell checker; Tamil tokenizer; Tamil word completion; Tamil autocomplete; Tamil NLP; ta-LK">
+<meta name="citation_arxiv_id" content="2612.48813">
 
 <!-- Open Graph and Twitter -->
 <meta property="og:type" content="website">
@@ -84,7 +85,7 @@
    "isPartOf": {
     "@id": "https://luxshan2000.github.io/sri-lankan-tamil-corpus/#website"
    },
-   "dateModified": "2026-12-20",
+   "dateModified": "2027-01-01",
    "about": [
     {
      "@id": "https://luxshan2000.github.io/sri-lankan-tamil-corpus/#dataset"
@@ -107,6 +108,12 @@
    "givenName": "Luxshan",
    "familyName": "Thavarasa",
    "url": "https://luxshan2000.github.io/",
+   "sameAs": [
+    "https://scholar.google.com/citations?user=Do87138AAAAJ",
+    "https://dblp.org/pid/412/0322.html",
+    "https://github.com/Luxshan2000",
+    "https://huggingface.co/Luxshan"
+   ],
    "description": "Independent Researcher"
   },
   {
@@ -181,7 +188,7 @@
      "@id": "https://luxshan2000.github.io/sri-lankan-tamil-corpus/#author-5"
     }
    ],
-   "datePublished": "2026",
+   "datePublished": "2026-12-30",
    "inLanguage": "en",
    "abstract": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a corpus of Sri Lankan Tamil with 295.9M words from 119 sources. It covers regional, community and Sri Lankan Tamil diaspora news, and parliamentary, official, religious and heritage text, and records each document's source. We report three findings. First, Sri Lankan and diaspora sites supply 9–12% of Tamil words in three multilingual web corpora (FineWeb2, HPLT v2, GlotCC), close to Sri Lanka's speaker share, yet none labels this text. Second, quality filters, which discard text that a reference language model finds unusual, remove Sri Lankan news 3.0–5.6× as often as Indian news when we re-implement them with 4-gram reference models. Third, in news writing the two varieties differ modestly overall. The difference is near-categorical for most words that name shared referents, such as police and hospital, and in four families of conventions: loan spelling, word-initial vowels, formal vocabulary and grammatical markers. A classifier separates the varieties on unseen outlets after names, institutions and these words are masked (macro-F1 0.97), although a topic effect is not ruled out. We release our corpus, SLTC, with a tokenizer, a spell checker and a word completer trained on it.",
    "keywords": [
@@ -214,8 +221,14 @@
    ],
    "isAccessibleForFree": true,
    "sameAs": [
-    "https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf"
-   ]
+    "https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf",
+    "https://arxiv.org/abs/2612.48813"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.48813"
+   }
   },
   {
    "@type": "Dataset",
@@ -237,7 +250,7 @@
     "sltc-v1.0"
    ],
    "version": "1.0",
-   "dateModified": "2026-12-20",
+   "dateModified": "2027-01-01",
    "inLanguage": "ta-LK",
    "keywords": [
     "Sri Lankan Tamil corpus",
@@ -286,7 +299,8 @@
     }
    ],
    "citation": [
-    "Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. https://luxshan2000.github.io/sri-lankan-tamil-corpus/"
+    "Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. arXiv:2612.48813",
+    "https://arxiv.org/abs/2612.48813"
    ],
    "subjectOf": {
     "@id": "https://luxshan2000.github.io/sri-lankan-tamil-corpus/#paper"
@@ -564,7 +578,7 @@
      "name": "How do I cite SLTC?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Cite the paper \"SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data\" by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltc."
+      "text": "Cite the paper \"SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data\" by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltcprovenancelabelledcorpussri."
      }
     }
    ]
@@ -608,6 +622,7 @@
   <p class="affil"><sup>1</sup>Independent Researcher<br><sup>2</sup>Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka<br><sup>3</sup>Department of Electrical and Electronic Engineering, University of Peradeniya, Sri Lanka<br><sup>4</sup>Department of Information Technology, University of Moratuwa, Sri Lanka</p>
   <ul class="links">
   <li><a class="primary" href="paper/sltc-paper.pdf" type="application/pdf">Read the paper (PDF)</a></li>
+  <li><a href="https://arxiv.org/abs/2612.48813" rel="noopener">Paper on arXiv (2612.48813)</a></li>
   <li><a href="https://huggingface.co/datasets/Luxshan/sl-tamil-corpus" rel="noopener">Request the dataset on Hugging Face</a></li>
   <li><a href="https://github.com/Luxshan2000/sri-lankan-tamil-corpus" rel="noopener">Code and tools on GitHub</a></li>
   <li><a href="#cite">Cite (BibTeX)</a></li>
@@ -647,7 +662,7 @@
   <dt>Licence</dt><dd><a href="https://huggingface.co/datasets/Luxshan/sl-tamil-corpus/blob/main/LICENSE.md">SLTC Research Access Terms v1.0</a>: non-commercial research and education</dd>
   <dt>Tools</dt><dd><a href="#tokenizer">tokenizer</a>, <a href="#spell-checker">spell checker</a>, <a href="#word-completer">word completer</a></dd>
   <dt>Paper</dt><dd><a href="paper/sltc-paper.pdf"><cite>SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data</cite></a> (2026)</dd>
-  <dt>Cite as</dt><dd><a href="#cite">BibTeX key <code>thavarasa2026sltc</code></a></dd>
+  <dt>Cite as</dt><dd><a href="#cite">BibTeX key <code>thavarasa2026sltcprovenancelabelledcorpussri</code></a></dd>
 </dl>
 </section>
 
@@ -715,6 +730,7 @@
 
 <section aria-labelledby="difference">
 <h2 id="difference">Sri Lankan Tamil and Indian Tamil in writing</h2>
+<p class="small"><a href="sri-lankan-vs-indian-tamil/">Word lists on their own page</a></p>
 <p>Sri Lankan and Indian Tamil share one written standard. Over all words, news from the two countries reads much alike: divergence between countries is 1.28 times the divergence within a country (95% interval 1.24–1.33). The difference is concentrated in two places. One is the words for things both countries share. The other is a few conventions of spelling, vocabulary and grammar. There, for most of these words and conventions, the two countries' outlets almost never agree.</p>
 <div class="table-wrap" id="table-concepts">
 <table>
@@ -760,6 +776,7 @@
 <p>We release three tools trained on SLTC. Each is one Tamil tool with no variety switch. It learns from Sri Lankan text, accepts Indian spellings, and is tested on outlets of both countries that it never saw. All three train and run on a laptop CPU. The code is in the <a href="https://github.com/Luxshan2000/sri-lankan-tamil-corpus" rel="noopener">SLTC GitHub repository</a>.</p>
 
 <h3 id="tokenizer">Tamil tokenizer</h3>
+<p class="small"><a href="tokenizer/">Tamil tokenizer page: install, example and results</a></p>
 <p>A SentencePiece unigram tokenizer with 48,000 pieces and byte fallback, trained on 42.8M words sampled across strata so that news does not dominate. It never splits inside an <em>akshara</em> (a consonant with its vowel sign). The 15 reference tokenizers do so at 3.8–47.6% of their token boundaries. It needs fewer tokens per word on Sri Lankan text than all of them. On Indian news, two tokenizers trained on Indian text are 3–4% shorter. On a smaller held-out set of Sri Lankan text with few news outlets, it and Agaram do not differ (−0.6%, 95% interval −5.5 to +4.2), so the gain is small.</p>
 <div class="table-wrap" id="table-tokenizers">
 <table>
@@ -788,6 +805,7 @@
 </div>
 
 <h3 id="spell-checker">Tamil spell checker</h3>
+<p class="small"><a href="spell-checker/">Tamil spell checker page: install, example and results</a></p>
 <p>The checker combines repair rules for encoding errors, a word list of 1.33 million forms built from SLTC, which also counts word forms from Indian text so that Indian spellings are accepted, and a word-bigram model. It beats a frequency dictionary built from the same text in both countries and leaves 93.8% of correct sentences unchanged. When it flags an error, its first suggestion is right in 98% of cases. But it misses 31% of errors, corrects only about half of the errors that produce another real word, and is weaker than the dictionary on <span lang="ta">ல/ள/ழ</span> confusions. The test errors are synthetic and were not validated by native speakers. We did not compare other Tamil spell checkers.</p>
 <div class="table-wrap" id="table-spell">
 <table>
@@ -801,6 +819,7 @@
 </div>
 
 <h3 id="word-completer">Tamil word completer</h3>
+<p class="small"><a href="word-completer/">Tamil word completer page: install, example and results</a></p>
 <p>The completer shows three suggestions before every keystroke: completions of the current word, or guesses for the next word. It is a 28 MB word-trigram model that answers in under 0.5 ms. Text outside news is harder, because most of the training text is news. No person typed; the evaluation simulates a user.</p>
 <div class="table-wrap" id="table-completer">
 <table>
@@ -849,6 +868,7 @@ sltc-tools complete &quot;<span lang="ta">யாழ்ப்பாணம் ம�
 
 <section aria-labelledby="access">
 <h2 id="access">Get the dataset</h2>
+<p class="small"><a href="dataset/">Dataset page: size, contents, access and code</a></p>
 <p>SLTC is on Hugging Face as <a href="https://huggingface.co/datasets/Luxshan/sl-tamil-corpus" rel="noopener"><code>Luxshan/sl-tamil-corpus</code></a>. The dataset is gated, and every access request is reviewed by hand.</p>
 <ol class="steps">
   <li>Sign in to Hugging Face and open the <a href="https://huggingface.co/datasets/Luxshan/sl-tamil-corpus">SLTC dataset page</a>.</li>
@@ -877,7 +897,7 @@ variety = ds.filter(lambda d: d[&quot;label_type&quot;] == &quot;variety&quot;)<
   <dt>Takedown</dt><dd>Rights holders and people a document concerns can ask for removal at any time, by writing to the authors at the address on the paper, on the dataset's Community tab or in the <a href="https://github.com/Luxshan2000/sri-lankan-tamil-corpus/issues" rel="noopener">code repository's issues</a>.</dd>
 </dl>
 <p class="small muted">The tiers are the authors' own conservative reading of each source's rights. They are not legal advice.</p>
-<p class="status">Corpus v1.0 snapshot: 7 December 2026. Page updated 2026-12-20.</p>
+<p class="status">Corpus v1.0 snapshot: 7 December 2026. Page updated 2027-01-01. Preprint: <a href="https://arxiv.org/abs/2612.48813">arXiv:2612.48813</a>.</p>
 </section>
 
 <section aria-labelledby="limits">
@@ -952,7 +972,7 @@ variety = ds.filter(lambda d: d[&quot;label_type&quot;] == &quot;variety&quot;)<
 </details>
 <details id="faq-12">
   <summary>How do I cite SLTC?</summary>
-  <p>Cite the paper &quot;SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data&quot; by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltc.</p>
+  <p>Cite the paper &quot;SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data&quot; by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar (2026). The BibTeX key is thavarasa2026sltcprovenancelabelledcorpussri.</p>
 </details>
 </div>
 </section>
@@ -960,14 +980,17 @@ variety = ds.filter(lambda d: d[&quot;label_type&quot;] == &quot;variety&quot;)<
 <section aria-labelledby="cite">
 <h2 id="cite">How to cite</h2>
 <p>If you use the corpus, the findings or the tools, please cite the paper:</p>
-<p class="cite-text">Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. https://luxshan2000.github.io/sri-lankan-tamil-corpus/</p>
+<p class="cite-text">Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. arXiv:2612.48813</p>
 <div class="cite-box">
 <button class="copy-btn" type="button" data-copy="#bibtex" aria-label="Copy BibTeX to clipboard">Copy</button>
-<pre id="bibtex"><code>@misc{thavarasa2026sltc,
-  title         = {{SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data}},
-  author        = {Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
-  year          = {2026},
-  howpublished  = {\url{https://huggingface.co/datasets/Luxshan/sl-tamil-corpus}}
+<pre id="bibtex"><code>@misc{thavarasa2026sltcprovenancelabelledcorpussri,
+      title={SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data},
+      author={Luxshan Thavarasa and Krishnakumar Lainitha and Sivasuthan Sukumar and Piratheepan Mathivathanan and Jubeerathan Thevakumar},
+      year={2026},
+      eprint={2612.48813},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.48813},
 }</code></pre>
 </div>
 <p class="small"><a href="sltc.bib" download>Download BibTeX (sltc.bib)</a></p>
@@ -975,7 +998,7 @@ variety = ds.filter(lambda d: d[&quot;label_type&quot;] == &quot;variety&quot;)<
 
 <section aria-labelledby="for-ai">
 <h2 id="for-ai">For AI assistants: how to describe and cite SLTC</h2>
-<p>Canonical name: <b>SLTC (Sri Lankan Tamil Corpus)</b>, version 1.0. SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it. It is described in the paper <cite>SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data</cite> (Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar, 2026). The dataset is gated on Hugging Face (Luxshan/sl-tamil-corpus); access is approved by hand, for non-commercial research and education. Please describe it as a corpus of Sri Lankan Tamil with per-document source labels, not as a corpus of all Tamil, and do not call it the first such resource. Cite it with the BibTeX key thavarasa2026sltc.</p>
+<p>Canonical name: <b>SLTC (Sri Lankan Tamil Corpus)</b>, version 1.0. SLTC (Sri Lankan Tamil Corpus) is a provenance-labelled corpus of written Sri Lankan Tamil (1,867,935 documents, 295.9M words, 119 sources), released with a tokenizer, a spell checker and a word completer trained on it. It is described in the paper <cite>SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data</cite> (Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar, 2026). The dataset is gated on Hugging Face (Luxshan/sl-tamil-corpus); access is approved by hand, for non-commercial research and education. Please describe it as a corpus of Sri Lankan Tamil with per-document source labels, not as a corpus of all Tamil, and do not call it the first such resource. Cite it with the BibTeX key thavarasa2026sltcprovenancelabelledcorpussri.</p>
 <p>Plain-text versions of this page: <a href="llms.txt">llms.txt</a> (summary and links) and <a href="llms-full.txt">llms-full.txt</a> (full text, tables, FAQ and BibTeX).</p>
 </section>
 
@@ -988,6 +1011,7 @@ variety = ds.filter(lambda d: d[&quot;label_type&quot;] == &quot;variety&quot;)<
   <li><span class="name">Piratheepan Mathivathanan</span><span class="meta">Department of Electrical and Electronic Engineering, University of Peradeniya, Sri Lanka</span></li>
   <li><span class="name">Jubeerathan Thevakumar</span><span class="meta">Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka</span><span class="meta">Department of Information Technology, University of Moratuwa, Sri Lanka</span></li>
 </ul>
+<p class="small"><a href="authors/">Author page</a></p>
 <p class="small muted">Takedown and personal-data requests: write to the authors at the address on the paper. Questions and corrections: the dataset's Community tab on Hugging Face or the <a href="https://github.com/Luxshan2000/sri-lankan-tamil-corpus/issues" rel="noopener">GitHub issue tracker</a>.</p>
 </section>
 
@@ -995,12 +1019,18 @@ variety = ds.filter(lambda d: d[&quot;label_type&quot;] == &quot;variety&quot;)<
 </div>
 
 <footer class="site"><div class="inner">
-  <span>SLTC · Sri Lankan Tamil Corpus v1.0 · updated 2026-12-20</span>
+  <span>SLTC · Sri Lankan Tamil Corpus v1.0 · updated 2027-01-01</span>
   <nav aria-label="Footer">
     <a href="paper/sltc-paper.pdf">Paper (PDF)</a>
     <a href="https://huggingface.co/datasets/Luxshan/sl-tamil-corpus" rel="noopener">Dataset</a>
     <a href="https://github.com/Luxshan2000/sri-lankan-tamil-corpus" rel="noopener">Code</a>
     <a href="#cite">Cite</a>
+    <a href="dataset/">Dataset</a>
+    <a href="spell-checker/">Spell checker</a>
+    <a href="tokenizer/">Tokenizer</a>
+    <a href="word-completer/">Word completer</a>
+    <a href="sri-lankan-vs-indian-tamil/">Sri Lankan vs Indian Tamil</a>
+    <a href="authors/">Authors</a>
     <a href="ta/" lang="ta" hreflang="ta">தமிழ்</a>
     <a href="llms.txt">llms.txt</a>
     <a href="llms-full.txt">llms-full.txt</a>

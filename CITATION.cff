@@ -40,5 +40,9 @@ preferred-citation:
   title: "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data"
   authors: *authors
   year: 2026
-  url: "https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf"
-  # arXiv: add "identifiers" with the arXiv DOI or URL when the preprint is online.
+  journal: "arXiv preprint arXiv:2612.48813"
+  url: "https://arxiv.org/abs/2612.48813"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.48813"
+      description: "arXiv preprint"

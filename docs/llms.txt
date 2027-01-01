@@ -6,6 +6,16 @@ SLTC is described in the paper "SLTC: A Provenance-Labelled Corpus of Sri Lankan
 
 ## Paper
 - [SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data (PDF)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/paper/sltc-paper.pdf): corpus construction, web-data audit, filter study, comparison with Indian Tamil, and the three tools
+- [arXiv:2612.48813](https://arxiv.org/abs/2612.48813): preprint page
+- [HTML version](https://arxiv.org/html/2612.48813): full text of the paper
+
+## Topic pages
+- [Sri Lankan Tamil dataset](https://luxshan2000.github.io/sri-lankan-tamil-corpus/dataset/): Sri Lankan Tamil dataset: 295.9M words and 1,867,935 documents from 119 sources, each with source labels. How to get access and load it.
+- [Tamil spell checker](https://luxshan2000.github.io/sri-lankan-tamil-corpus/spell-checker/): Tamil spell checker in Python that accepts Sri Lankan and Indian spellings. Runs offline on a CPU. Install command, example and test results.
+- [Tamil tokenizer](https://luxshan2000.github.io/sri-lankan-tamil-corpus/tokenizer/): Tamil SentencePiece tokenizer with 48,000 pieces that never splits a Tamil letter. Compared with 15 tokenizers, including Llama, Gemma and Qwen.
+- [Tamil word prediction and autocomplete](https://luxshan2000.github.io/sri-lankan-tamil-corpus/word-completer/): Tamil word completion and next-word prediction in Python. A 28 MB model that runs offline on a CPU and saves 51.9% of keystrokes on Sri Lankan news.
+- [Sri Lankan Tamil vs Indian Tamil: differences in writing](https://luxshan2000.github.io/sri-lankan-tamil-corpus/sri-lankan-vs-indian-tamil/): Written Sri Lankan Tamil vs Indian Tamil: different words for police, hospital, school and date, spelling and grammar differences, measured on news text.
+- [Authors of the Sri Lankan Tamil Corpus (SLTC)](https://luxshan2000.github.io/sri-lankan-tamil-corpus/authors/): SLTC is by Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan and Jubeerathan Thevakumar.
 
 ## Dataset
 - [SLTC on Hugging Face](https://huggingface.co/datasets/Luxshan/sl-tamil-corpus): 1,867,935 documents, 295.9M words, 119 sources; Parquet; gated, manual approval
@@ -17,8 +27,8 @@ SLTC is described in the paper "SLTC: A Provenance-Labelled Corpus of Sri Lankan
 - [Tool results](https://luxshan2000.github.io/sri-lankan-tamil-corpus/#tools): tokenizer 1.72 tokens per word on Sri Lankan text; spell checker F0.5 0.80; word completer saves 51.9% of keystrokes on Sri Lankan news
 
 ## How to cite
-- [BibTeX](https://luxshan2000.github.io/sri-lankan-tamil-corpus/sltc.bib): key thavarasa2026sltc
-- Citation: Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. https://luxshan2000.github.io/sri-lankan-tamil-corpus/
+- [BibTeX](https://luxshan2000.github.io/sri-lankan-tamil-corpus/sltc.bib): key thavarasa2026sltcprovenancelabelledcorpussri
+- Citation: Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, and Jubeerathan Thevakumar. 2026. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data. arXiv:2612.48813
 
 ## Optional
 - [Full plain-text version of the page](https://luxshan2000.github.io/sri-lankan-tamil-corpus/llms-full.txt): all facts, tables, FAQ, limitations and BibTeX
